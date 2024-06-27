@@ -18,7 +18,7 @@ dbLoadRecords("$(ADVIMBA)/db/vimba.template", "P=$(PREFIX),R=$(INSTANCE):,PORT=$
 dbLoadRecords("$(ADGENICAM)/db/$(MODEL).template",  "P=$(PREFIX),R=$(INSTANCE):,PORT=$(INSTANCE)")
 
 # Create a standard arrays plugin
-NDStdArraysConfigure("Image1", 5, 0, "$(INSTANCE)", 0, 0)
+NDStdArraysConfigure("$(INSTANCE)Image", 5, 0, "$(INSTANCE)", 0, 0)
 
 # Need to determine certain values from input parameters
 iocshRun('epicsEnvSet("__FTVL", "$($(TYPE=Int8)_VAL)")', "Int8_VAL=UCHAR, UInt8_VAL=UCHAR, Int16_VAL=SHORT, UInt16_VAL=SHORT, Int32_VAL=LONG, UInt32_VAL=LONG, Float32_VAL=DOUBLE, Float64_VAL=DOUBLE")
