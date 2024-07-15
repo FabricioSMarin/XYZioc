@@ -35,7 +35,7 @@ sub parse
 	
 	my %output = %{$procserv_info{$PS_PROC}};
 	
-	my $CHECK_FILE = "$output{PREFIX}.txt";
+	my $CHECK_FILE = "$FindBin::RealBin/$output{PREFIX}.txt";
 	
 	if (-e $CHECK_FILE && -f $CHECK_FILE)
 	{	
