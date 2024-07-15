@@ -24,7 +24,7 @@ $procserv_info{"CONSOLE"} = { "PREFIX" => "ioc${IOC_NAME}-console",
 							
 sub my_ip
 {
-	return inet_ntoa((gethostbyname(hostname))[4]);
+	return inet_ntoa(inet_aton(hostname));
 }
 							
 sub parse 
