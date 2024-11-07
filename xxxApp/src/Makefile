@@ -32,7 +32,13 @@ PROD_IOC = $(PROD_NAME)
 ##################################################################
 DBD_SUFFIX_cygwin32 = $(error Cygwin not supported)
 DBD_SUFFIX_Darwin = Darwin
+
+ifeq (x86_64, $(ARCH_CLASS))
 DBD_SUFFIX_Linux = Linux
+else
+DBD_SUFFIX_Linux = Linux_arm
+endif
+
 DBD_SUFFIX_RTEMS = $(error RTEMS not supported)
 DBD_SUFFIX_vxWorks = VX
 DBD_SUFFIX_WIN32 = Win$(if $(findstring 32, $(T_A)),32,64)
@@ -127,14 +133,18 @@ ifdef OPTICS
 endif
 
 ifdef MCA
+ifeq (x86_64, $(ARCH_CLASS))
   $(DBD_NAME)_DBD += mcaSupport.dbd
   $(PROD_NAME)_LIBS := mca $($(PROD_NAME)_LIBS)
+endif
 endif
 
 ifneq ($(OS_CLASS), vxWorks)
 ifdef QUADEM
+ifeq (x86_64, $(ARCH_CLASS))
   $(DBD_NAME)_DBD += drvAHxxx.dbd drvTetrAMM.dbd
   $(PROD_NAME)_LIBS := quadEM $($(PROD_NAME)_LIBS)
+endif
 endif
 endif
 
@@ -161,7 +171,7 @@ ifdef MOTOR
   ifdef SNCSEQ
   $(DBD_NAME)_DBD += devAerotechSeq.dbd devNewportSeq.dbd
   endif
-  $(DBD_NAME)_DBD += devOriel.dbd devPC6K.dbd devPIJena.dbd devPIMotor.dbd PI_GSC2Support.dbd
+  $(DBD_NAME)_DBD += devOriel.dbd devPC6K.dbd devPIJena.dbd devPIMotor.dbd PI_GCS2Support.dbd
   $(DBD_NAME)_DBD += devSPiiPlus.dbd devSmartMotorMotor.dbd devSoftMotor.dbd
   $(DBD_NAME)_DBD += devThorLabs.dbd motorSimSupport.dbd
 
@@ -480,12 +490,15 @@ ifdef PVADRIVER
 endif
     
   ifdef DANTE
+  ifeq (x86_64, $(ARCH_CLASS))
     $(DBD_NAME)_DBD += mcaDanteSupport.dbd
     $(PROD_NAME)_LIBS := mcaDante $($(PROD_NAME)_LIBS)
     $(PROD_NAME)_SYS_LIBS += XGL_DPP
   endif
+  endif
     
   ifdef DXP
+  ifeq (x86_64, $(ARCH_CLASS))
     # If your host supports parallel port or USB interfaces to Saturn DXP, set
     # LINUX_USB_INSTALLED to YES in <synApps>/configure/CONFIG_SITE.
     ifeq ($(LINUX_USB_INSTALLED), YES)
@@ -494,6 +507,7 @@ endif
       $(PROD_NAME)_SYS_LIBS += usb 
     endif
   endif
+  endif
 
   ifdef ETHERIP
     $(DBD_NAME)_DBD += ether_ip.dbd
@@ -501,6 +515,7 @@ endif
   endif
 
   ifdef MCA
+  ifeq (x86_64, $(ARCH_CLASS))
     # If your host supports libpcap and libnet and you want to build Canberra network
     # support, set LINUX_NET_INSTALLED to YES in <synApps>/configure/CONFIG_SITE.
     ifeq ($(LINUX_NET_INSTALLED), YES)
@@ -516,6 +531,7 @@ endif
       $(PROD_NAME)_LIBS := mcaAmptek $($(PROD_NAME)_LIBS)
       $(PROD_NAME)_SYS_LIBS += usb-1.0
     endif
+  endif
   endif
 
   ifdef IPAC
@@ -561,24 +577,29 @@ endif
   endif
     
   ifdef XSPRESS3
+  ifeq (x86_64, $(ARCH_CLASS))
     $(DBD_NAME)_DBD += xspress3Support.dbd
     $(PROD_NAME)_LIBS := xspress3Epics xspress3 img_mod $($(PROD_NAME)_LIBS)
     $(PROD_NAME)_SYS_LIBS += pthread rt
-    
+  endif
   endif
     
   ifdef LABJACK
+  ifeq (x86_64, $(ARCH_CLASS))
     $(DBD_NAME)_DBD += LabJackSupport.dbd
     $(PROD_NAME)_LIBS := LabJack LabJackM $($(PROD_NAME)_LIBS)
+  endif
   endif
 
   ifdef MEASCOMP
   ifdef ULDAQ
+  ifeq (x86_64, $(ARCH_CLASS))
     uldaq_DIR = $(ULDAQ)/lib
 
     $(DBD_NAME)_DBD += measCompSupport.dbd
     $(PROD_NAME)_LIBS := uldaq $($(PROD_NAME)_LIBS)
     $(PROD_NAME)_LIBS := measComp $($(PROD_NAME)_LIBS)
+  endif
   endif
   endif
 
