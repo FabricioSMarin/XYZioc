@@ -1,0 +1,16 @@
+# $Id$
+
+file "$(OPTICS)/opticsApp/Db/fb_epid.db"
+  {
+    {
+        P=XYZ:epid1,  
+	IN=XYZ:epid1:sim.VAL, 
+	OUT=XYZ:epid1:sim.D, 
+	MODE=PID,   
+	CALC=A,    
+	PERMIT1="XYZ:epid1:on.VAL",      
+	PERMIT2="",      
+	PERMIT3="",      
+	PERMIT4=""
+    }
+  }
