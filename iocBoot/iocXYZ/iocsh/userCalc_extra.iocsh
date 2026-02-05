@@ -1,0 +1,19 @@
+# ### userCalc.iocsh ###
+
+###MODIFIED by Fabricio 5/24/25
+#- ###################################################
+#- PREFIX         - IOC Prefix
+#- CALC           - Location of Calc module
+#- creates calcs 11-20)
+#- ARRAY_SIZE     - Optional: Size of userArrayCalc array
+#-                  Default:  8000
+#- ###################################################
+
+
+#- ## Stuff for user programming ###
+dbLoadRecords("$(CALC)/db/userCalcs10more.db","P=$(PREFIX),N10=20,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19")
+dbLoadRecords("$(CALC)/db/userCalcOuts10more.db","P=$(PREFIX),N10=20,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19")
+dbLoadRecords("$(CALC)/db/userStringCalcs10more.db","P=$(PREFIX),N10=20,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19")
+dbLoadRecords("$(CALC)/db/userArrayCalcs10more.db","P=$(PREFIX),N10=20,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19,N=$(ARRAY_SIZE=8000)")
+dbLoadRecords("$(CALC)/db/userTransforms10more.db","P=$(PREFIX),N10=20,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19")
+dbLoadRecords("$(CALC)/db/userAve10more.db","P=$(PREFIX),N10=20,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19")

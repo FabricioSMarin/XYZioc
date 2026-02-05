@@ -11,17 +11,27 @@ errlogInit(20000)
 dbLoadDatabase("../../dbd/iocXYZLinux.dbd")
 iocXYZLinux_registerRecordDeviceDriver(pdbbase)
 
-< settings.iocsh
-< common.iocsh
+< iocsh/settings.iocsh
+< iocsh/common.iocsh
+
+#< keithley.iocsh
+#< new_focus.cmd
+#< smaract.cmd
+#< XIA_filters.cmd
+#< SR570.cmd
+#< pic862.cmd
+
+dbLoadRecords("$(MOTOR)/db/motorUtil.db", "P=XYZ:")
+dbLoadTemplate("substitutions/fb_epid.substitutions")
 
 #- devIocStats
 dbLoadRecords("$(DEVIOCSTATS)/db/iocAdminSoft.db","IOC=$(PREFIX)")
-#- PV aliases change :: into :
 dbLoadRecords("$(TOP)/XYZApp/Db/iocAdminSoft_aliases.db","P=$(PREFIX)")
 
 ###############################################################################
 iocInit
 ###############################################################################
+saveData_Init("saveData.req", "P=$(PREFIX)")
 
 # write all the PV names to a local file
 dbl > dbl-all.txt

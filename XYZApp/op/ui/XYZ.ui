@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>622</width>
-    <height>284</height>
+    <width>614</width>
+    <height>245</height>
    </rect>
   </property>
   <property name="styleSheet">
@@ -70,7 +70,7 @@ QPushButton
          <property name="font">
           <font>
            <family>Verdana</family>
-           <pointsize>13</pointsize>
+           <pointsize>11</pointsize>
            <weight>75</weight>
            <bold>true</bold>
           </font>
@@ -105,7 +105,7 @@ QPushButton
     </item>
     <item>
      <widget class="caFrame" name="caframe_3">
-      <layout class="QVBoxLayout" name="verticalLayout" stretch="9,2">
+      <layout class="QVBoxLayout" name="verticalLayout" stretch="0,0">
        <property name="spacing">
         <number>5</number>
        </property>
@@ -170,7 +170,7 @@ QTabBar::tab:selected
 QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
          </property>
          <property name="currentIndex">
-          <number>0</number>
+          <number>6</number>
          </property>
          <widget class="QWidget" name="tab">
           <property name="Fill" stdset="0">
@@ -2961,185 +2961,8 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
            <property name="margin">
             <number>10</number>
            </property>
-           <item row="3" column="0">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_17">
-             <property name="label">
-              <string notr="true">-  Autocoll </string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>Autocollimator; </string>
-             </property>
-             <property name="files">
-              <string>Elcomat.ui;Elcomat.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:;P=XYZ:</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="0" column="0">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_35">
-             <property name="label">
-              <string notr="true">-  Preamps  </string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>SRS 570 Current Preamplifier #A1;SRS 570 Current Preamplifier #A2;SRS 570 Current Preamplifier #A3;SRS 570 Current Preamplifier #A4;SRS 570 Current Preamplifier #A5;Femto Current Preamplifier</string>
-             </property>
-             <property name="files">
-              <string>SR570_tiny.ui;SR570_tiny.ui;SR570_tiny.ui;SR570_tiny.ui;SR570_tiny.ui;femto.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,A=A1;P=XYZ:,A=A2;P=XYZ:,A=A3;P=XYZ:,A=A4;P=XYZ:,A=A5;P=XYZ:,H=fem01:,F=seq01:,AC=XYZ:Unidig1Bo9</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false;false;false;false;false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="1" column="0">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_16">
-             <property name="label">
-              <string notr="true">-  Encoders </string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>Heidenhain AWE1024;Heidenhain AWE1024;Heidenhain ND261;Heidenhain IK320</string>
-             </property>
-             <property name="files">
-              <string>HeidEncoder.ui;HeidEncoder.ui;HeidND261.ui;HeidIK320_group.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:, A=6;P=XYZ:, A=7;P=XYZ:;P=XYZ:,card=card0,group=5</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false;false;false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="2" column="0">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_6">
-             <property name="label">
-              <string notr="true">-  HP Laser </string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>HP Laser Axis 1;HP Laser Axis 2</string>
-             </property>
-             <property name="files">
-              <string>HPLaserAxis.ui;HPLaserAxis.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,Q=HPLaser1;P=XYZ:,Q=HPLaser2</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="0" column="1">
-            <widget class="caRelatedDisplay" name="carelateddisplay_24">
-             <property name="label">
-              <string notr="true">-Digitel Vac</string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>Digitel Pump</string>
-             </property>
-             <property name="files">
-              <string>Pump.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,PUMP=ip1</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-            </widget>
-           </item>
-           <item row="0" column="4">
-            <widget class="caRelatedDisplay" name="carelateddisplay_17">
+           <item row="3" column="4">
+            <widget class="caRelatedDisplay" name="carelateddisplay_22">
              <property name="label">
               <string notr="true">-</string>
              </property>
@@ -3156,39 +2979,6 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
                <green>132</green>
                <blue>0</blue>
               </color>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-            </widget>
-           </item>
-           <item row="1" column="1">
-            <widget class="caRelatedDisplay" name="carelateddisplay_21">
-             <property name="label">
-              <string notr="true">-MPC IonPump</string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>MPC Pump</string>
-             </property>
-             <property name="files">
-              <string>Pump.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,PUMP=ip2</string>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
@@ -3228,39 +3018,6 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="2" column="1">
-            <widget class="caRelatedDisplay" name="carelateddisplay_61">
-             <property name="label">
-              <string notr="true">-MPC TSPPump</string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>MPC TSP Pump</string>
-             </property>
-             <property name="files">
-              <string>Pump.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,PUMP=tsp1</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-            </widget>
-           </item>
            <item row="2" column="4">
             <widget class="caRelatedDisplay" name="carelateddisplay_62">
              <property name="label">
@@ -3294,80 +3051,8 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="0" column="2">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_5">
-             <property name="label">
-              <string notr="true">-Keithley 2K</string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>Keithley 2000 DMM #1;Keithley 2000 DMM #2;Keithley DMM (thermistors)</string>
-             </property>
-             <property name="files">
-              <string>Keithley2kDMM_mf.ui;Keithley2kDMM_mf.ui;KeithleyDMM.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,Dmm=D1;P=XYZ:,Dmm=D2;P=XYZ:</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="1" column="2">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_36">
-             <property name="label">
-              <string notr="true">- Eurotherm </string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>Eurotherm;Eurotherm 2k</string>
-             </property>
-             <property name="files">
-              <string>Eurotherm.ui;Eurotherm2k.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:;P=XYZ:,TC=1</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false;false;false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="1" column="3">
-            <widget class="caRelatedDisplay" name="carelateddisplay_20">
+           <item row="0" column="4">
+            <widget class="caRelatedDisplay" name="carelateddisplay_17">
              <property name="label">
               <string notr="true">-</string>
              </property>
@@ -3390,10 +3075,10 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="2" column="2">
-            <widget class="caRelatedDisplay" name="carelateddisplay_19">
+           <item row="3" column="3">
+            <widget class="caRelatedDisplay" name="carelateddisplay_18">
              <property name="label">
-              <string notr="true">- LakeShore </string>
+              <string notr="true">-</string>
              </property>
              <property name="foreground">
               <color>
@@ -3408,15 +3093,6 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
                <green>132</green>
                <blue>0</blue>
               </color>
-             </property>
-             <property name="labels">
-              <string>LakeShore Temp. Controller</string>
-             </property>
-             <property name="files">
-              <string>LakeShore.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,Q=TC1</string>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
@@ -3456,77 +3132,8 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="3" column="2">
-            <widget class="caRelatedDisplay" name="carelateddisplay_23">
-             <property name="label">
-              <string notr="true">-  ILM202   </string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>Oxford ILM202 Cryogen Level Meter;</string>
-             </property>
-             <property name="files">
-              <string>Oxford_ILM202.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,S=s1</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-            </widget>
-           </item>
-           <item row="3" column="1">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_41">
-             <property name="label">
-              <string notr="true">- Octupole  </string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>OctupoleRamp;temp</string>
-             </property>
-             <property name="files">
-              <string>OctupoleRamp.ui;octupoleTempRead.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,Q=octupole:;P=XYZ:,Q=Oct:</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="3" column="3">
-            <widget class="caRelatedDisplay" name="carelateddisplay_18">
+           <item row="1" column="3">
+            <widget class="caRelatedDisplay" name="carelateddisplay_20">
              <property name="label">
               <string notr="true">-</string>
              </property>
@@ -3588,10 +3195,10 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="3" column="4">
-            <widget class="caRelatedDisplay" name="carelateddisplay_22">
+           <item row="3" column="2">
+            <widget class="caRelatedDisplay" name="carelateddisplay_23">
              <property name="label">
-              <string notr="true">-</string>
+              <string notr="true">-  ILM202   </string>
              </property>
              <property name="foreground">
               <color>
@@ -3607,8 +3214,401 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
                <blue>0</blue>
               </color>
              </property>
+             <property name="labels">
+              <string>Oxford ILM202 Cryogen Level Meter;</string>
+             </property>
+             <property name="files">
+              <string>Oxford_ILM202.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,S=s1</string>
+             </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="2">
+            <widget class="caRelatedDisplay" name="carelateddisplay_19">
+             <property name="label">
+              <string notr="true">- LakeShore </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>LakeShore Temp. Controller</string>
+             </property>
+             <property name="files">
+              <string>LakeShore.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,Q=TC1</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="2">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_36">
+             <property name="label">
+              <string notr="true">- Eurotherm </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>Eurotherm;Eurotherm 2k</string>
+             </property>
+             <property name="files">
+              <string>Eurotherm.ui;Eurotherm2k.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:;P=XYZ:,TC=1</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false;false;false</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="2">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_5">
+             <property name="label">
+              <string notr="true">-Keithley 2K</string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>Keithley 2000 DMM #1;Keithley 2000 DMM #2;Keithley DMM (thermistors)</string>
+             </property>
+             <property name="files">
+              <string>Keithley2kDMM_mf.ui;Keithley2kDMM_mf.ui;KeithleyDMM.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,Dmm=D1;P=XYZ:,Dmm=D2;P=XYZ:</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="1">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_41">
+             <property name="label">
+              <string notr="true">- Octupole  </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>OctupoleRamp;temp</string>
+             </property>
+             <property name="files">
+              <string>OctupoleRamp.ui;octupoleTempRead.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,Q=octupole:;P=XYZ:,Q=Oct:</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="1">
+            <widget class="caRelatedDisplay" name="carelateddisplay_61">
+             <property name="label">
+              <string notr="true">-MPC TSPPump</string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>MPC TSP Pump</string>
+             </property>
+             <property name="files">
+              <string>Pump.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,PUMP=tsp1</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="1">
+            <widget class="caRelatedDisplay" name="carelateddisplay_21">
+             <property name="label">
+              <string notr="true">-MPC IonPump</string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>MPC Pump</string>
+             </property>
+             <property name="files">
+              <string>Pump.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,PUMP=ip2</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="caRelatedDisplay" name="carelateddisplay_24">
+             <property name="label">
+              <string notr="true">-Digitel Vac</string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>Digitel Pump</string>
+             </property>
+             <property name="files">
+              <string>Pump.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,PUMP=ip1</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="0">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_17">
+             <property name="label">
+              <string notr="true">-  Autocoll </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>Autocollimator; </string>
+             </property>
+             <property name="files">
+              <string>Elcomat.ui;Elcomat.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:;P=XYZ:</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false</string>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_6">
+             <property name="label">
+              <string notr="true">-  HP Laser </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>HP Laser Axis 1;HP Laser Axis 2</string>
+             </property>
+             <property name="files">
+              <string>HPLaserAxis.ui;HPLaserAxis.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,Q=HPLaser1;P=XYZ:,Q=HPLaser2</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false</string>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_16">
+             <property name="label">
+              <string notr="true">-  Encoders </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>Heidenhain AWE1024;Heidenhain AWE1024;Heidenhain ND261;Heidenhain IK320</string>
+             </property>
+             <property name="files">
+              <string>HeidEncoder.ui;HeidEncoder.ui;HeidND261.ui;HeidIK320_group.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:, A=6;P=XYZ:, A=7;P=XYZ:;P=XYZ:,card=card0,group=5</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false;false;false</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="0">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_35">
+             <property name="label">
+              <string notr="true">-  Preamps  </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>SRS 570 Current Preamplifier #A1;SRS 570 Current Preamplifier #A2;SRS 570 Current Preamplifier #A3;SRS 570 Current Preamplifier #A4;SRS 570 Current Preamplifier #A5;Femto Current Preamplifier</string>
+             </property>
+             <property name="files">
+              <string>SR570_tiny.ui;SR570_tiny.ui;SR570_tiny.ui;SR570_tiny.ui;SR570_tiny.ui;femto.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,A=A1;P=XYZ:,A=A2;P=XYZ:,A=A3;P=XYZ:,A=A4;P=XYZ:,A=A5;P=XYZ:,H=fem01:,F=seq01:,AC=XYZ:Unidig1Bo9</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false;false;false;false;false</string>
              </property>
             </widget>
            </item>
@@ -3631,10 +3631,10 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
            <property name="margin">
             <number>10</number>
            </property>
-           <item row="1" column="3">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_14">
+           <item row="0" column="0">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_55">
              <property name="label">
-              <string notr="true">-BunchClock </string>
+              <string notr="true">-  userCalc </string>
              </property>
              <property name="foreground">
               <color>
@@ -3651,19 +3651,154 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
               </color>
              </property>
              <property name="labels">
-              <string>Bunch Clock Generator;Bunch Clock display A;Bunch Clock 3id Top screen</string>
+              <string>userCalcs 1-20;ExtrauserCalcs 1-20;user stringCalcs 1-20;user transforms 1-20;user string seqs 1-20;user arrayCalcs 1-20;user average 1-10;user calcOuts 1-20;editSseq</string>
              </property>
              <property name="files">
-              <string>BunchClkGen.ui;BunchClkGenA.ui;BunchClkGenTop.ui</string>
+              <string>userCalcs20.ui;userCalcs20.ui;userStringCalcs20.ui;userTransforms20.ui;userStringSeqs20.ui;userArrayCalcs20.ui;userAve10.ui;userCalcOuts20.ui;editSseq.ui</string>
              </property>
              <property name="args">
-              <string>UNIT=XYZ:BnchClkGen;UNIT=XYZ:BnchClkGen;UNIT=XYZ:BnchClkGen</string>
+              <string>P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:Extra,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,Q=ES:</string>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
              </property>
              <property name="removeParent" stdset="0">
-              <string>false;false;false</string>
+              <string>false;false;false;false;false;false;false;false;false;false;false;false;false;false;false;false</string>
+             </property>
+            </widget>
+           </item>
+           <item row="3" column="2">
+            <widget class="caRelatedDisplay" name="carelateddisplay_4">
+             <property name="label">
+              <string notr="true">-extra</string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>extra</string>
+             </property>
+             <property name="files">
+              <string>userCalcs10.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:Extra2</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="1">
+            <widget class="caRelatedDisplay" name="carelateddisplay_3">
+             <property name="label">
+              <string notr="true">-userScripts</string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>userScripts 1-10;userScripts 11-20</string>
+             </property>
+             <property name="files">
+              <string>userScripts10.ui;userScripts10.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,R=set1:;P=XYZ:,R=set2:</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+            </widget>
+           </item>
+           <item row="2" column="0">
+            <widget class="caRelatedDisplay" name="carelateddisplay_7">
+             <property name="label">
+              <string notr="true">-busy record</string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>busy record 1;busy record 2</string>
+             </property>
+             <property name="files">
+              <string>xxBusyRecord.ui;xxBusyRecord.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,R=mybusy1;P=XYZ:,R=mybusy2</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+            </widget>
+           </item>
+           <item row="1" column="0">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_38">
+             <property name="label">
+              <string notr="true">-  softGlue </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>softGlueMenu;softGlue2 Menu;shift 1;shift 2;SoftGlue Circuits</string>
+             </property>
+             <property name="files">
+              <string>softGlueMenu.ui;softGlueMenu.ui;softGlue_Shift32_bare.ui;softGlue_Shift32_bare.ui;configMenu.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,H=softGlue:;P=XYZ:,H=softGlue2:;P=XYZ:,H=softGlue:,N=1;P=XYZ:,H=softGlue:,N=2;P=XYZ:,CONFIG=SG</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false;false;false;false</string>
              </property>
             </widget>
            </item>
@@ -3703,10 +3838,10 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="3" column="0">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_39">
+           <item row="1" column="4">
+            <widget class="caRelatedDisplay" name="carelateddisplay_70">
              <property name="label">
-              <string notr="true">-  FuncGen  </string>
+              <string notr="true">-</string>
              </property>
              <property name="foreground">
               <color>
@@ -3723,67 +3858,13 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
               </color>
              </property>
              <property name="labels">
-              <string>funcGen</string>
+              <string>1</string>
              </property>
              <property name="files">
-              <string>FuncGen.ui</string>
+              <string>1</string>
              </property>
              <property name="args">
-              <string>P=XYZ:,Q=fgen</string>
-             </property>
-             <property name="fontScaleMode" stdset="0">
-              <enum>EPushButton::WidthAndHeight</enum>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="3" column="3">
-            <widget class="caRelatedDisplay" name="carelateddisplay_5">
-             <property name="label">
-              <string notr="true">-</string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-            </widget>
-           </item>
-           <item row="3" column="2">
-            <widget class="caRelatedDisplay" name="carelateddisplay_4">
-             <property name="label">
-              <string notr="true">-</string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
+              <string>1</string>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
@@ -3856,8 +3937,8 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="1" column="4">
-            <widget class="caRelatedDisplay" name="carelateddisplay_70">
+           <item row="3" column="3">
+            <widget class="caRelatedDisplay" name="carelateddisplay_5">
              <property name="label">
               <string notr="true">-</string>
              </property>
@@ -3875,24 +3956,15 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
                <blue>0</blue>
               </color>
              </property>
-             <property name="labels">
-              <string>1</string>
-             </property>
-             <property name="files">
-              <string>1</string>
-             </property>
-             <property name="args">
-              <string>1</string>
-             </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
              </property>
             </widget>
            </item>
-           <item row="0" column="2">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_3">
+           <item row="2" column="3">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_47">
              <property name="label">
-              <string notr="true">-   Scan    </string>
+              <string notr="true">- shutterDo </string>
              </property>
              <property name="foreground">
               <color>
@@ -3909,26 +3981,26 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
               </color>
              </property>
              <property name="labels">
-              <string>Scan1 (for all scans);Scan2 (for 2D &amp; higher scans);Scan3 (for 3D &amp; higher scans);Scan4 (for 4D scans);ScanH (for Hardware-assisted scans);test scanParms2Pos;saveData controls;aux scan;scanProgress;scan1Menu</string>
+              <string>shutterDo;shutterSim</string>
              </property>
              <property name="files">
-              <string>scan.ui;scan.ui;scan.ui;scan.ui;scan.ui;scanParms2Pos.ui;scan_saveData.ui;scanAux.ui;ProgressBar.ui;configMenu.ui</string>
+              <string>shutterDo.ui;shutterSim.ui</string>
              </property>
              <property name="args">
-              <string>P=XYZ:,N=1,S=scan1;P=XYZ:,N=2,S=scan2;P=XYZ:,N=3,S=scan3;P=XYZ:,N=4,S=scan4;P=XYZ:,N=H,S=scanH;P=XYZ:,Q=m7_8,SCAN=XYZ:scan1,PV1=XYZ:m7,PV2=XYZ:m8;P=XYZ:;P=XYZ:,S=scanAux;P=XYZ:,B=XYZ:scanProgress:;P=XYZ:,CONFIG=scan1</string>
+              <string>P=XYZ:,Q=s2:,SHUTTER_STATUS=XYZ:sim2:B_SHTRS_CLOSED,OPEN_PV=XYZ:sim2:open,CLOSE_PV=XYZ:sim2:close;P=XYZ:,Q=sim2:,SHUTTER_STATUS=XYZ:sim2:B_SHTRS_CLOSED,OPEN_PV=XYZ:sim2:openCmd,CLOSE_PV=XYZ:sim2:closeCmd</string>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
              </property>
              <property name="removeParent" stdset="0">
-              <string>false;false;false;false;false;false;false;false;false;false</string>
+              <string>false;false</string>
              </property>
             </widget>
            </item>
-           <item row="1" column="2">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_34">
+           <item row="1" column="3">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_14">
              <property name="label">
-              <string notr="true">-ramp_tweak </string>
+              <string notr="true">-BunchClock </string>
              </property>
              <property name="foreground">
               <color>
@@ -3945,13 +4017,49 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
               </color>
              </property>
              <property name="labels">
-              <string>ramp/tweak rt1;ramp/tweak rt2</string>
+              <string>Bunch Clock Generator;Bunch Clock display A;Bunch Clock 3id Top screen</string>
              </property>
              <property name="files">
-              <string>ramp_tweak.ui;ramp_tweak.ui</string>
+              <string>BunchClkGen.ui;BunchClkGenA.ui;BunchClkGenTop.ui</string>
              </property>
              <property name="args">
-              <string>P=XYZ:,Q=rt1;P=XYZ:,Q=rt2</string>
+              <string>UNIT=XYZ:BnchClkGen;UNIT=XYZ:BnchClkGen;UNIT=XYZ:BnchClkGen</string>
+             </property>
+             <property name="stackingMode" stdset="0">
+              <enum>caRowColMenu::Menu</enum>
+             </property>
+             <property name="removeParent" stdset="0">
+              <string>false;false;false</string>
+             </property>
+            </widget>
+           </item>
+           <item row="0" column="4">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_28">
+             <property name="label">
+              <string notr="true">-  caputRec </string>
+             </property>
+             <property name="foreground">
+              <color>
+               <red>228</red>
+               <green>228</green>
+               <blue>228</blue>
+              </color>
+             </property>
+             <property name="background">
+              <color>
+               <red>53</red>
+               <green>132</green>
+               <blue>0</blue>
+              </color>
+             </property>
+             <property name="labels">
+              <string>caputRecorder;caputRecorderA</string>
+             </property>
+             <property name="files">
+              <string>caputRecorder.ui;caputRecorder.ui</string>
+             </property>
+             <property name="args">
+              <string>P=XYZ:,L=XYZ:;P=XYZA:,L=XYZ:</string>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
@@ -4000,10 +4108,10 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="2" column="3">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_47">
+           <item row="1" column="2">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_34">
              <property name="label">
-              <string notr="true">- shutterDo </string>
+              <string notr="true">-ramp_tweak </string>
              </property>
              <property name="foreground">
               <color>
@@ -4020,13 +4128,13 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
               </color>
              </property>
              <property name="labels">
-              <string>shutterDo;shutterSim</string>
+              <string>ramp/tweak rt1;ramp/tweak rt2</string>
              </property>
              <property name="files">
-              <string>shutterDo.ui;shutterSim.ui</string>
+              <string>ramp_tweak.ui;ramp_tweak.ui</string>
              </property>
              <property name="args">
-              <string>P=XYZ:,Q=s2:,SHUTTER_STATUS=XYZ:sim2:B_SHTRS_CLOSED,OPEN_PV=XYZ:sim2:open,CLOSE_PV=XYZ:sim2:close;P=XYZ:,Q=sim2:,SHUTTER_STATUS=XYZ:sim2:B_SHTRS_CLOSED,OPEN_PV=XYZ:sim2:openCmd,CLOSE_PV=XYZ:sim2:closeCmd</string>
+              <string>P=XYZ:,Q=rt1;P=XYZ:,Q=rt2</string>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
@@ -4036,10 +4144,10 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="1" column="0">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_38">
+           <item row="3" column="0">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_39">
              <property name="label">
-              <string notr="true">-  softGlue </string>
+              <string notr="true">-  FuncGen  </string>
              </property>
              <property name="foreground">
               <color>
@@ -4056,88 +4164,22 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
               </color>
              </property>
              <property name="labels">
-              <string>softGlueMenu;softGlue2 Menu;shift 1;shift 2;SoftGlue Circuits</string>
+              <string>funcGen</string>
              </property>
              <property name="files">
-              <string>softGlueMenu.ui;softGlueMenu.ui;softGlue_Shift32_bare.ui;softGlue_Shift32_bare.ui;configMenu.ui</string>
+              <string>FuncGen.ui</string>
              </property>
              <property name="args">
-              <string>P=XYZ:,H=softGlue:;P=XYZ:,H=softGlue2:;P=XYZ:,H=softGlue:,N=1;P=XYZ:,H=softGlue:,N=2;P=XYZ:,CONFIG=SG</string>
+              <string>P=XYZ:,Q=fgen</string>
+             </property>
+             <property name="fontScaleMode" stdset="0">
+              <enum>EPushButton::WidthAndHeight</enum>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
              </property>
              <property name="removeParent" stdset="0">
-              <string>false;false;false;false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="0" column="0">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_50">
-             <property name="label">
-              <string notr="true">-  userCalc </string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>user calcs 1-10;user stringCalcs 1-10;user transforms 1-10;user string seqs 1-10;user arrayCalcs 1-10;user average 1-10;user calcs 11-20;user calcOuts 1-10;user stringCalcs 11-20;user transforms 11-20;user string seqs 11-20;user arrayCalcs 11-20;user average 11-20;user calcOuts 11-20;editSseq</string>
-             </property>
-             <property name="files">
-              <string>userCalcs10.ui;userStringCalcs10.ui;userTransforms10.ui;userStringSeqs10.ui;userArrayCalcs10.ui;userAve10.ui;userCalcs10.ui;userCalcOuts10.ui;userStringCalcs10more.ui;userTransforms10more.ui;userStringSeqs10more.ui;userArrayCalcs10more.ui;userAve10more.ui;userCalcOuts10more.ui;editSseq.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:;P=XYZ:;P=XYZ:;P=XYZ:;P=XYZ:;P=XYZ:;P=XYZ:;P=XYZ:,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19,N10=20;P=XYZ:,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19,N10=20;P=XYZ:,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19,N10=20;P=XYZ:,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19,N10=20;P=XYZ:,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19,N10=20;P=XYZ:,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19,N10=20;P=XYZ:,N1=11,N2=12,N3=13,N4=14,N5=15,N6=16,N7=17,N8=18,N9=19,N10=20;P=XYZ:,Q=ES:</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
-             </property>
-             <property name="removeParent" stdset="0">
-              <string>false;false;false;false;false;false;false;false;false;false;false;false;false;false;false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="0" column="1">
-            <widget class="caRelatedDisplay" name="carelateddisplay_3">
-             <property name="label">
-              <string notr="true">-userScripts</string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>userScripts 1-10;userScripts 11-20</string>
-             </property>
-             <property name="files">
-              <string>userScripts10.ui;userScripts10.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,R=set1:;P=XYZ:,R=set2:</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
+              <string>false</string>
              </property>
             </widget>
            </item>
@@ -4249,10 +4291,10 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
              </property>
             </widget>
            </item>
-           <item row="0" column="4">
-            <widget class="caRelatedDisplay" name="caRelatedDisplay_28">
+           <item row="0" column="2">
+            <widget class="caRelatedDisplay" name="caRelatedDisplay_3">
              <property name="label">
-              <string notr="true">-  caputRec </string>
+              <string notr="true">-   Scan    </string>
              </property>
              <property name="foreground">
               <color>
@@ -4269,56 +4311,238 @@ QWidget[Fill=&quot;True&quot;] { background: rgba(0,0,0,0); }</string>
               </color>
              </property>
              <property name="labels">
-              <string>caputRecorder;caputRecorderA</string>
+              <string>step Inner;step outer;step detector (scanH);fly outer ;fly inner;saveData controls;scanProgress;scan1 Menu</string>
              </property>
              <property name="files">
-              <string>caputRecorder.ui;caputRecorder.ui</string>
+              <string>scan_full.ui;scan_full.ui;scan_full.ui;Fscan_full.ui;Fscan_full.ui;scan_saveData.ui;ProgressBar.ui;configMenu.ui;configMenu.ui</string>
              </property>
              <property name="args">
-              <string>P=XYZ:,L=XYZ:;P=XYZA:,L=XYZ:</string>
+              <string>P=XYZ:,N=1,S=scan1;P=XYZ:,N=2,S=scan2;P=XYZ:,N=H,S=scanH;P=XYZ:,N=1,S=Fscan1;P=XYZ:,N=H,S=FscanH;P=XYZ:;P=XYZ:,B=XYZ:scanProgress:;P=XYZ:,CONFIG=scan</string>
+             </property>
+             <property name="fontScaleMode" stdset="0">
+              <enum>EPushButton::None</enum>
              </property>
              <property name="stackingMode" stdset="0">
               <enum>caRowColMenu::Menu</enum>
              </property>
              <property name="removeParent" stdset="0">
-              <string>false;false</string>
-             </property>
-            </widget>
-           </item>
-           <item row="2" column="0">
-            <widget class="caRelatedDisplay" name="carelateddisplay_7">
-             <property name="label">
-              <string notr="true">-busy record</string>
-             </property>
-             <property name="foreground">
-              <color>
-               <red>228</red>
-               <green>228</green>
-               <blue>228</blue>
-              </color>
-             </property>
-             <property name="background">
-              <color>
-               <red>53</red>
-               <green>132</green>
-               <blue>0</blue>
-              </color>
-             </property>
-             <property name="labels">
-              <string>busy record 1;busy record 2</string>
-             </property>
-             <property name="files">
-              <string>xxBusyRecord.ui;xxBusyRecord.ui</string>
-             </property>
-             <property name="args">
-              <string>P=XYZ:,R=mybusy1;P=XYZ:,R=mybusy2</string>
-             </property>
-             <property name="stackingMode" stdset="0">
-              <enum>caRowColMenu::Menu</enum>
+              <string>false;false;false;false;false;false;false;false;false;false</string>
              </property>
             </widget>
            </item>
           </layout>
+         </widget>
+         <widget class="QWidget" name="tab_7">
+          <attribute name="title">
+           <string>Custom</string>
+          </attribute>
+          <widget class="caRelatedDisplay" name="caRelatedDisplay_24">
+           <property name="geometry">
+            <rect>
+             <x>0</x>
+             <y>30</y>
+             <width>106</width>
+             <height>21</height>
+            </rect>
+           </property>
+           <property name="label">
+            <string notr="true">-   Scan    </string>
+           </property>
+           <property name="foreground">
+            <color>
+             <red>228</red>
+             <green>228</green>
+             <blue>228</blue>
+            </color>
+           </property>
+           <property name="background">
+            <color>
+             <red>53</red>
+             <green>132</green>
+             <blue>0</blue>
+            </color>
+           </property>
+           <property name="labels">
+            <string>step Inner;step outer;step detector (scanH);fly outer ;fly inner;saveData controls;scanProgress;scan1 Menu</string>
+           </property>
+           <property name="files">
+            <string>scan_full.ui;scan_full.ui;scan_full.ui;Fscan_full.ui;Fscan_full.ui;scan_saveData.ui;ProgressBar.ui;configMenu.ui;configMenu.ui</string>
+           </property>
+           <property name="args">
+            <string>P=XYZ:,N=1,S=scan1;P=XYZ:,N=2,S=scan2;P=XYZ:,N=H,S=scanH;P=XYZ:,N=1,S=Fscan1;P=XYZ:,N=H,S=FscanH;P=XYZ:;P=XYZ:,B=XYZ:scanProgress:;P=XYZ:,CONFIG=scan</string>
+           </property>
+           <property name="fontScaleMode" stdset="0">
+            <enum>EPushButton::None</enum>
+           </property>
+           <property name="stackingMode" stdset="0">
+            <enum>caRowColMenu::Menu</enum>
+           </property>
+           <property name="removeParent" stdset="0">
+            <string>false;false;false;false;false;false;false;false;false;false</string>
+           </property>
+          </widget>
+          <widget class="caRelatedDisplay" name="caRelatedDisplay_56">
+           <property name="geometry">
+            <rect>
+             <x>0</x>
+             <y>0</y>
+             <width>106</width>
+             <height>21</height>
+            </rect>
+           </property>
+           <property name="label">
+            <string notr="true">-  userCalc </string>
+           </property>
+           <property name="foreground">
+            <color>
+             <red>228</red>
+             <green>228</green>
+             <blue>228</blue>
+            </color>
+           </property>
+           <property name="background">
+            <color>
+             <red>53</red>
+             <green>132</green>
+             <blue>0</blue>
+            </color>
+           </property>
+           <property name="labels">
+            <string>userCalcs 1-20;ExtrauserCalcs 1-20;user stringCalcs 1-20;user transforms 1-20;user string seqs 1-20;user arrayCalcs 1-20;user average 1-10;user calcOuts 1-20;editSseq</string>
+           </property>
+           <property name="files">
+            <string>userCalcs20.ui;userCalcs20.ui;userStringCalcs20.ui;userTransforms20.ui;userStringSeqs20.ui;userArrayCalcs20.ui;userAve10.ui;userCalcOuts20.ui;editSseq.ui</string>
+           </property>
+           <property name="args">
+            <string>P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:Extra,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10;P=XYZ:,N1=1,N2=2,N3=3,N4=4,N5=5,N6=6,N7=7,N8=8,N9=9,N10=10,N11=11,N12=12,N13=13,N14=14,N15=15,N16=16,N17=17,N18=18,N19=19,N20=20;P=XYZ:,Q=ES:</string>
+           </property>
+           <property name="stackingMode" stdset="0">
+            <enum>caRowColMenu::Menu</enum>
+           </property>
+           <property name="removeParent" stdset="0">
+            <string>false;false;false;false;false;false;false;false;false;false;false;false;false;false;false;false</string>
+           </property>
+          </widget>
+          <widget class="caRelatedDisplay" name="carelateddisplay_38">
+           <property name="geometry">
+            <rect>
+             <x>0</x>
+             <y>60</y>
+             <width>106</width>
+             <height>20</height>
+            </rect>
+           </property>
+           <property name="label">
+            <string notr="true">-busy record</string>
+           </property>
+           <property name="foreground">
+            <color>
+             <red>228</red>
+             <green>228</green>
+             <blue>228</blue>
+            </color>
+           </property>
+           <property name="background">
+            <color>
+             <red>53</red>
+             <green>132</green>
+             <blue>0</blue>
+            </color>
+           </property>
+           <property name="labels">
+            <string>busy record 1;busy record 2</string>
+           </property>
+           <property name="files">
+            <string>xxBusyRecord.ui;xxBusyRecord.ui</string>
+           </property>
+           <property name="args">
+            <string>P=XYZ:,R=mybusy1;P=XYZ:,R=mybusy2</string>
+           </property>
+           <property name="stackingMode" stdset="0">
+            <enum>caRowColMenu::Menu</enum>
+           </property>
+          </widget>
+          <widget class="caRelatedDisplay" name="caRelatedDisplay_48">
+           <property name="geometry">
+            <rect>
+             <x>116</x>
+             <y>0</y>
+             <width>105</width>
+             <height>21</height>
+            </rect>
+           </property>
+           <property name="label">
+            <string notr="true">-   timer   </string>
+           </property>
+           <property name="foreground">
+            <color>
+             <red>228</red>
+             <green>228</green>
+             <blue>228</blue>
+            </color>
+           </property>
+           <property name="background">
+            <color>
+             <red>53</red>
+             <green>132</green>
+             <blue>0</blue>
+            </color>
+           </property>
+           <property name="labels">
+            <string>timer</string>
+           </property>
+           <property name="files">
+            <string>timer.ui</string>
+           </property>
+           <property name="args">
+            <string>P=XYZ:,N=1</string>
+           </property>
+           <property name="stackingMode" stdset="0">
+            <enum>caRowColMenu::Menu</enum>
+           </property>
+           <property name="removeParent" stdset="0">
+            <string>false</string>
+           </property>
+          </widget>
+          <widget class="caRelatedDisplay" name="carelateddisplay_83">
+           <property name="geometry">
+            <rect>
+             <x>0</x>
+             <y>90</y>
+             <width>106</width>
+             <height>21</height>
+            </rect>
+           </property>
+           <property name="label">
+            <string notr="true">-Motors 1-8  </string>
+           </property>
+           <property name="foreground">
+            <color>
+             <red>228</red>
+             <green>228</green>
+             <blue>228</blue>
+            </color>
+           </property>
+           <property name="background">
+            <color>
+             <red>53</red>
+             <green>132</green>
+             <blue>0</blue>
+            </color>
+           </property>
+           <property name="labels">
+            <string>1-8</string>
+           </property>
+           <property name="files">
+            <string>topMotors8.ui</string>
+           </property>
+           <property name="args">
+            <string>P=XYZ:,M1=m1,M2=m2,M3=m3,M4=m4,M5=m5,M6=m6,M7=m7,M8=m8</string>
+           </property>
+           <property name="stackingMode" stdset="0">
+            <enum>caRowColMenu::Menu</enum>
+           </property>
+          </widget>
          </widget>
         </widget>
        </item>
